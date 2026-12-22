@@ -1,2 +1,3 @@
 # CipHud
-Allows You To Changes Hud Size Position and Scale
+Allows You To Changes On/Off HUD Position Scale and Rounded
+ 
