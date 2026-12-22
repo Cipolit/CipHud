@@ -2,7 +2,6 @@ package dev.cip.ciphud;
 
 import java.util.Locale;
 
-/** HUD groups. anchor = the screen point that stays fixed while scaling. */
 public enum Part {
 	ACTIONBAR(0.5f, 1, -68, true),
 	HOTBAR(0.5f, 1, 0, false),

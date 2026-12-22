@@ -16,7 +16,6 @@ public abstract class GuiGraphicsMixin {
 	@Shadow
 	public abstract void fill(int x0, int y0, int x1, int y1, int color);
 
-	// Every flat HUD background (chat, tab, scoreboard, subtitles, actionbar) goes through fill.
 	@Inject(method = "fill(IIIII)V", at = @At("HEAD"), cancellable = true)
 	private void ciphud$roundFill(int x0, int y0, int x1, int y1, int color, CallbackInfo ci) {
 		if (!CipHud.rounding || x1 - x0 < 6 || y1 - y0 < 6) return;
@@ -24,7 +23,6 @@ public abstract class GuiGraphicsMixin {
 		ci.cancel();
 	}
 
-	// Potion effect boxes are textures, so swap them for a rounded fill.
 	@Inject(method = "blitSprite(Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIII)V",
 			at = @At("HEAD"), cancellable = true)
 	private void ciphud$roundEffect(GuiPipeline pipeline, Identifier sprite, int x, int y, int w, int h, CallbackInfo ci) {
@@ -35,7 +33,7 @@ public abstract class GuiGraphicsMixin {
 
 	private void ciphud$rounded(int x0, int y0, int x1, int y1, int color) {
 		boolean was = CipHud.rounding;
-		CipHud.rounding = false; // our own fill calls must not recurse
+		CipHud.rounding = false;
 		int r = Math.min(Config.radius(), Math.min(x1 - x0, y1 - y0) / 2);
 		for (int i = 0; i < r; i++) {
 			double dy = r - i - 0.5;

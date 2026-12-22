@@ -13,7 +13,6 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.resources.Identifier;
 
 public class CipHud implements ClientModInitializer {
-	/** Element being drawn with rounded backgrounds, read by the mixin. Render thread only. */
 	public static boolean rounding;
 
 	@Override
