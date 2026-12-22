@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "ciphud",
+  "version": "${version}",
+  "name": "CipHud",
+  "description": "Toggle, scale, move and round HUD elements.",
+  "authors": ["Cipolit"],
+  "environment": "client",
+  "icon": "assets/ciphud/icon.png",
+  "entrypoints": { "client": ["dev.cip.ciphud.CipHud"] },
+  "mixins": ["ciphud.mixins.json"],
+  "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.1", "java": ">=25", "fabric-api": "*", "yet_another_config_lib_v3": ">=3.9.12" }
+}
