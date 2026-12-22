@@ -12,13 +12,13 @@ import net.minecraft.network.chat.Component;
 
 public final class ConfigScreen {
 	public static Screen create(Screen parent) {
-		ConfigCategory.Builder toggle = category("On/Off");
-		ConfigCategory.Builder scale = category("Scale");
-		ConfigCategory.Builder position = category("Position");
-		ConfigCategory.Builder rounded = category("Rounded");
+		ConfigCategory.Builder toggle = category("toggle");
+		ConfigCategory.Builder scale = category("scale");
+		ConfigCategory.Builder position = category("position");
+		ConfigCategory.Builder rounded = category("rounded");
 
 		rounded.option(Option.<Integer>createBuilder()
-				.name(Component.literal("Radius"))
+				.name(Component.translatable("ciphud.option.radius"))
 				.binding(3, Config::radius, Config::setRadius)
 				.controller(o -> IntegerSliderControllerBuilder.create(o).range(1, 8).step(1))
 				.build());
@@ -26,23 +26,23 @@ public final class ConfigScreen {
 		for (Part p : Part.values()) {
 			Config.Entry e = Config.get(p);
 			toggle.option(Option.<Boolean>createBuilder()
-					.name(Component.literal(p.label))
+					.name(Component.translatable(p.key()))
 					.binding(true, () -> e.enabled, v -> e.enabled = v)
 					.controller(TickBoxControllerBuilder::create)
 					.build());
 			scale.option(Option.<Float>createBuilder()
-					.name(Component.literal(p.label))
+					.name(Component.translatable(p.key()))
 					.binding(1f, () -> e.scale, v -> e.scale = v)
 					.controller(o -> FloatSliderControllerBuilder.create(o).range(0.5f, 2f).step(0.05f))
 					.build());
 			position.group(OptionGroup.createBuilder()
-					.name(Component.literal(p.label))
+					.name(Component.translatable(p.key()))
 					.option(offset("X", () -> e.x, v -> e.x = v))
 					.option(offset("Y", () -> e.y, v -> e.y = v))
 					.build());
 			if (p.canRound) {
 				rounded.option(Option.<Boolean>createBuilder()
-						.name(Component.literal(p.label))
+						.name(Component.translatable(p.key()))
 						.binding(true, () -> e.rounded, v -> e.rounded = v)
 						.controller(TickBoxControllerBuilder::create)
 						.build());
@@ -61,7 +61,7 @@ public final class ConfigScreen {
 	}
 
 	private static ConfigCategory.Builder category(String name) {
-		return ConfigCategory.createBuilder().name(Component.literal(name));
+		return ConfigCategory.createBuilder().name(Component.translatable("ciphud.category." + name));
 	}
 
 	private static Option<Integer> offset(String axis, java.util.function.Supplier<Integer> get,

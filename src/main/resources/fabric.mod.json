@@ -7,7 +7,8 @@
   "authors": ["Cipolit"],
   "environment": "client",
   "icon": "assets/ciphud/icon.png",
-  "entrypoints": { "client": ["dev.cip.ciphud.CipHud"] },
+  "entrypoints": { "client": ["dev.cip.ciphud.CipHud"], "modmenu": ["dev.cip.ciphud.ModMenuIntegration"] },
   "mixins": ["ciphud.mixins.json"],
+  "suggests": { "modmenu": "*" },
   "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.1", "java": ">=25", "fabric-api": "*", "yet_another_config_lib_v3": ">=3.9.12" }
 }

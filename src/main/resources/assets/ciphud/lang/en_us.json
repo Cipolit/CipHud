@@ -1,1 +1,16 @@
-{ "key.ciphud.config": "Buka config CipHud" }
+{
+  "key.ciphud.config": "Open CipHud config",
+  "modmenu.descriptionTranslation.ciphud": "Toggle, scale, move and round HUD elements.",
+  "ciphud.category.toggle": "On/Off",
+  "ciphud.category.scale": "Scale",
+  "ciphud.category.position": "Position",
+  "ciphud.category.rounded": "Rounded",
+  "ciphud.option.radius": "Radius",
+  "ciphud.part.actionbar": "Actionbar",
+  "ciphud.part.hotbar": "Hotbar Area",
+  "ciphud.part.chat": "Chat",
+  "ciphud.part.tab": "Player List",
+  "ciphud.part.scoreboard": "Scoreboard",
+  "ciphud.part.subtitles": "Subtitles",
+  "ciphud.part.effects": "Potion Effects"
+}

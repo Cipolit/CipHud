@@ -1,0 +1,16 @@
+{
+  "key.ciphud.config": "Buka config CipHud",
+  "modmenu.descriptionTranslation.ciphud": "Nyalakan, ubah ukuran, geser, dan bulatkan elemen HUD.",
+  "ciphud.category.toggle": "Aktif/Nonaktif",
+  "ciphud.category.scale": "Ukuran",
+  "ciphud.category.position": "Posisi",
+  "ciphud.category.rounded": "Sudut Bulat",
+  "ciphud.option.radius": "Radius",
+  "ciphud.part.actionbar": "Actionbar",
+  "ciphud.part.hotbar": "Area Hotbar",
+  "ciphud.part.chat": "Obrolan",
+  "ciphud.part.tab": "Daftar Pemain",
+  "ciphud.part.scoreboard": "Papan Skor",
+  "ciphud.part.subtitles": "Takarir",
+  "ciphud.part.effects": "Efek Ramuan"
+}
