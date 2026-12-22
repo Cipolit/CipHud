@@ -44,7 +44,7 @@
 ## Installation
 
 1. Install Fabric Loader for Minecraft 26.4.1.
-2. Download the jar from the latest [build of the 26.4.1 branch](../../actions/workflows/build.yml?query=branch%3A26.4.1).
+2. Download the `CipHud` jar from the [v1.0.0+26.4.1 release](https://github.com/Cipolit/CipHud/releases/tag/v1.0.0%2B26.4.1).
 3. Put the CipHud jar, Fabric API and YetAnotherConfigLib into your `mods` folder.
 
 ## Usage
